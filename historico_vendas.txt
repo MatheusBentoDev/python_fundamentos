@@ -1,0 +1,12 @@
+Camiseta - R$59
+Tenis - R$ 199,00 
+dildo - R$ 200
+teste - R$ 49
+teste2 - R$ 677
+& "C:/Program Files/Python311/python.exe" "z:/Fundamentos/Matheus Bento/12-escrita_arquivos/12.2-escrita_arquivos_input.py" - R$ & "C:/Program Files/Python311/python.exe" "z:/Fundamentos/Matheus Bento/12-escrita_arquivos/12.2-escrita_arquivos_input.py"
+teste - R$ 49
+TESTE - R$ 200
+teste2 - R$ 499
+TESTE99 - R$ 400
+teste8 - R$ 100
+teste19 - R$ 3913
